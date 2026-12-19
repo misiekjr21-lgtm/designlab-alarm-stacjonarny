@@ -1,0 +1,11 @@
+build*/
+sdkconfig
+sdkconfig.old
+managed_components/
+*.exe
+*.bin
+*.elf
+*.map
+*.log
+.vscode/settings.json
+**/secrets.h
